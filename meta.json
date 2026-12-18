@@ -1,0 +1,78 @@
+{
+ "format": 2,
+ "version_calcul": "2026-12-15.1",
+ "version": "20261218132130",
+ "generated": "2026-12-18T13:21:30+00:00",
+ "derniere_integration": "2026-12-18T12:18:25",
+ "decalage_sigz_heures": 2,
+ "sources": {
+  "PARCELLES12182026_.gpkg": "2026-12-18T12:23:47",
+  "20261209-151103__LEVEL1 actualisé.gpkg": "2026-12-09T15:11:01"
+ },
+ "regle_qr_depuis": "2026-08-10",
+ "totaux": {
+  "parcelles": 56224,
+  "qr": 32108,
+  "qr_reels": 30405,
+  "qr_presumes": 1703,
+  "qr_non_conformes": 33,
+  "digifor": 22356,
+  "sccarto": 20012,
+  "geom_vide": 50,
+  "centroides": 52546,
+  "sans_topographe": 3770,
+  "superficie_calculee": 34,
+  "topographes": 41,
+  "superficie_ha": 233796.79
+ },
+ "depts": {
+  "BANGOLO": {
+   "file": "parcelles_BANGOLO.geojson",
+   "n": 11572
+  },
+  "DIVO": {
+   "file": "parcelles_DIVO.geojson",
+   "n": 10835
+  },
+  "DUEKOUE": {
+   "file": "parcelles_DUEKOUE.geojson",
+   "n": 16328
+  },
+  "FACOBLY": {
+   "file": "parcelles_FACOBLY.geojson",
+   "n": 6993
+  },
+  "LAKOTA": {
+   "file": "parcelles_LAKOTA.geojson",
+   "n": 8603
+  },
+  "NON RATTACHE": {
+   "file": "parcelles_NON_RATTACHE.geojson",
+   "n": 1893
+  }
+ },
+ "villages": 368,
+ "avancement": {
+  "date_export": "2026-12-15T11:30",
+  "dossiers": 32245,
+  "parcelles_rattachees": 21577,
+  "etapes": {
+   "1": 38166,
+   "2": 1061,
+   "3": 1494,
+   "4": 6063,
+   "5": 9250,
+   "6": 190
+  },
+  "cf_signes": 190,
+  "validation": {
+   "dossiers": 4357,
+   "parcelles_rattachees": 4367,
+   "resultats": {
+    "V": 4103,
+    "S": 213,
+    "R": 51
+   }
+  }
+ }
+}
