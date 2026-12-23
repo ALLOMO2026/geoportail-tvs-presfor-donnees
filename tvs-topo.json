@@ -1,0 +1,21 @@
+{
+ "application": "TVS-topo",
+ "format": 1,
+ "version": "20261223-103933",
+ "genere": "2026-12-23T10:40:34",
+ "derniere_integration": "2026-12-23T10:02:23",
+ "fichier": "tvs-topo-parcelles-20261223-103933.bin",
+ "taille": 9379885,
+ "taille_base": 41951232,
+ "sha256": "d9f023bcfbe75e26e74974119bb56dd42d280ae5b87c5cee9cb067a3b497848b",
+ "empreinte_contenu": "bbc9f48cf993f8f0391b08049b11516853f07e356b93d5827dd3e7f416260b2a",
+ "parcelles": 57203,
+ "completes": 52544,
+ "sans_information": 4659,
+ "regions": {
+  "GUEMON": 36771,
+  "LOH-DJIBOUA": 20430,
+  "NON RATTACHE": 2
+ },
+ "regle": "complète = code QR ou numéro de dossier renseigné ; sinon aucune information"
+}
